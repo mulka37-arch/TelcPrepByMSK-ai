@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>🇩🇪 TELC Language Trainer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+<!-- ================= HOME SCREEN ================= -->
+
+<div id="homeScreen" class="menu-container">
+  <h2 class="app-title">🇩🇪 TELC Exam Trainer</h2>
+
+  <button class="btn primary moduleBtn" data-module="writing">✍️ Writing Practice</button>
+  <button class="btn secondary moduleBtn" data-module="reading">📖 Reading Practice</button>
+  <button class="btn secondary moduleBtn" data-module="listening">🎧 Listening Practice</button>
+  <button class="btn secondary moduleBtn" data-module="speaking">🗣 Speaking Practice</button>
+</div>
+
+
+
+<!-- =============== WRITING MODULE ================= -->
+
+<div id="writingModule" class="hidden">
+
+  <button class="btn secondary backBtn">⬅ Back to Menu</button>
+
+  <div class="app-container">
+    <h2 class="app-title">✍️ Writing Trainer (A1–B2)</h2>
+
+    <div class="controls">
+      <label for="levelSelect">Level:</label>
+      <select id="levelSelect">
+        <option value="A1">A1</option>
+        <option value="A2">A2</option>
+        <option value="B1">B1</option>
+        <option value="B2">B2</option>
+      </select>
+
+      <button id="nextBtn" class="btn primary">🔄 Next Task</button>
+      <button id="modeToggle" class="btn secondary">Mode: STUDY</button>
+      <button id="formatToggle" class="btn secondary">Format: NORMAL</button>
+    </div>
+
+    <div id="output" class="output-box">
+
+      <div class="section">
+        <h3>📌 Task Title</h3>
+        <div id="title" class="content"></div>
+      </div>
+
+      <div class="section">
+        <h3>📖 Task (English)</h3>
+        <div id="task" class="content"></div>
+      </div>
+
+      <div class="section">
+        <h3>✍️ Model Answer (German)</h3>
+        <div id="model" class="content"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>📝 Write Your Answer</h3>
+    <textarea id="practiceBox" class="practice" placeholder="Write here..."></textarea>
+    <button id="saveBtn" class="btn primary">💾 Save My Answer</button>
+  </div>
+
+  <div class="section">
+    <h3>📚 Saved Tasks</h3>
+    <button id="reviewBtn" class="btn secondary">📖 Show / Hide</button>
+    <div id="historyList" class="history-list"></div>
+  </div>
+
+  <button id="speakBtn" class="btn secondary">🔊 Read German</button>
+  <button id="translateSelectionBtn" class="btn secondary">🌍 Translate Selected Text</button>
+  <button id="vocabBtn" class="btn secondary">📘 My Vocabulary</button>
+
+  <div id="popup" class="popup hidden"></div>
+  <div id="vocabList" class="section hidden"></div>
+</div>
+
+
+
+<!-- ========== PLACEHOLDER SCREENS (COMING SOON) ========== -->
+
+<div id="readingModule" class="hidden">
+  <button class="btn secondary backBtn">⬅ Back</button>
+  <h2>📖 Reading Practice (Coming Soon)</h2>
+</div>
+
+<div id="listeningModule" class="hidden">
+  <button class="btn secondary backBtn">⬅ Back</button>
+  <h2>🎧 Listening Practice (Coming Soon)</h2>
+</div>
+
+<div id="speakingModule" class="hidden">
+  <button class="btn secondary backBtn">⬅ Back</button>
+  <h2>🗣 Speaking Practice (Coming Soon)</h2>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
