@@ -176,3 +176,27 @@ select {
   border-bottom: 1px solid #ccc;
   padding: 10px;
 }
+/* --- German Umlaut Keyboard --- */
+.umlaut-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.uKey {
+  font-size: 20px;
+  padding: 8px 14px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.uKey:hover {
+  background: #e7f1ff;
+  transform: scale(1.1);
+}
+

@@ -3202,3 +3202,27 @@ Mit freundlichen Grüßen
 …`
   }
 ];
+/* ========= UMLAUT KEYBOARD FUNCTION ========= */
+
+document.addEventListener("DOMContentLoaded", () => {
+  const keys = document.querySelectorAll(".uKey");
+  const textArea = document.getElementById("practiceBox");
+
+  keys.forEach(key => {
+    key.addEventListener("click", () => {
+      const symbol = key.innerText;
+
+      // Insert at cursor position
+      const start = textArea.selectionStart;
+      const end = textArea.selectionEnd;
+      const text = textArea.value;
+
+      textArea.value = text.substring(0, start) + symbol + text.substring(end);
+
+      // Reset cursor after insertion
+      textArea.selectionStart = textArea.selectionEnd = start + symbol.length;
+
+      textArea.focus();
+    });
+  });
+});
